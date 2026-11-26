@@ -94,6 +94,8 @@ reports/selection.json
 
 El snapshot incluido contiene **1.420 cierres diarios reales de diez empresas, del 1 de abril al 22 de octubre de 2026**. Su procedencia está en [DATOS.md](DATOS.md). Es una copia fija: no se actualiza por consultar la API. Comprueba su fecha antes de utilizarla en un ciclo nuevo.
 
+La comparación inicial de fuentes alternativas y sus límites está en [docs/FUENTES.md](docs/FUENTES.md). Comprueba de nuevo los planes y la cobertura antes de descargar datos, porque pueden cambiar.
+
 No cambies los originales para arreglar datos. Corrige la transformación y escribe en clean o curated. Una nueva descarga crea otra carpeta raw. El cargador comprueba las huellas para detectar cambios accidentales.
 
 ## 5. Ejecuta el ETL con PySpark
