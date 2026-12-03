@@ -154,7 +154,7 @@ docker build -t mi-api-inversion .
 docker run --rm -p 8000:8000 mi-api-inversion
 ```
 
-Elige un alojamiento que sirva esa API por HTTPS y conserva el artefacto después de reiniciar. No se incluye un despliegue automático ni se contrata un servicio. La URL pública debe devolver directamente el JSON, sin login ni una página HTML. Entrega al profesor tu nombre y la URL completa de `/api/predictions`.
+Para desplegarlo en Vercel, importa tu fork de GitHub como proyecto. Vercel detecta FastAPI desde `app.py`, instala las dependencias de `pyproject.toml` y sirve `/api/predictions` y `/api/health` como funciones Python. `vercel.json` incluye explícitamente el JSON publicado en el bundle. No hace falta configurar un comando Docker ni guardar el JSON en una base externa: se publica junto con el código. Después del despliegue, comprueba los dos endpoints en la URL HTTPS que Vercel te da y entrega al profesor la URL completa de `/api/predictions`.
 
 ## Continuidad de los RA
 
